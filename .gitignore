@@ -1,0 +1,4 @@
+#é pra ignorar a pasta venv
+.venv/
+#ignora as configurações do vscode
+.vscode/

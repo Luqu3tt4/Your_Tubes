@@ -1,0 +1,23 @@
+[project]
+name = "your-tubes"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Luccas Luzivan",email = "goisluccas8@gmail.com"}
+]
+readme = "README.md"
+
+#diz que as dependencias do python precisam garantir suporte pra todas as versoes entre 3.14 e 4.0 ( não incluindo a 4.0)
+requires-python = ">=3.14, <4.0"
+dependencies = [
+    "textual (>=8.2.7,<9.0.0)",
+    "yt-dlp (>=2026.3.17,<2027.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "your_tubes", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
